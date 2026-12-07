@@ -123,7 +123,7 @@ function forgotPassword() {
         <header class="login-card-head">
           <div class="login-brand">
             <span class="login-logo" aria-hidden="true">AKI</span>
-            <span class="login-brand-name">围术期 AKI 风险评估</span>
+            <span class="login-brand-name">基于加权软投票集成模型的急性肾损伤智能预测系统</span>
           </div>
           <ThemeSwitch />
         </header>
@@ -467,7 +467,7 @@ function forgotPassword() {
 }
 .login-card-head {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: var(--pilot-space-3);
   margin-bottom: var(--pilot-space-5);
@@ -475,25 +475,32 @@ function forgotPassword() {
 .login-brand {
   display: flex;
   align-items: center;
-  gap: var(--pilot-space-2);
+  gap: var(--pilot-space-3);
   min-width: 0;
 }
 .login-logo {
   display: grid;
   place-items: center;
-  width: 32px;
-  height: 32px;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  min-height: 40px;
   border: 1px solid var(--pilot-line-strong);
   border-radius: 10px;
   color: var(--pilot-accent);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
-  letter-spacing: .06em;
+  line-height: 1;
+  letter-spacing: 0.02em;
 }
 .login-brand-name {
+  flex: 1 1 auto;
+  min-width: 0;
   color: var(--pilot-ink);
   font-size: var(--pilot-font-sm);
   font-weight: 700;
+  line-height: 1.35;
 }
 .login-heading { margin-bottom: var(--pilot-space-5); }
 .login-kicker {
